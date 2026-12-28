@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bora Ilban Bayrakci</title>
+<meta name="description" content="Bora Ilban Bayrakci, final-year BSc Artificial Intelligence student at the University of Essex, working on reliable machine learning.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#15171a);--ink:light-dark(#1b1d20,#e6e8ea);--soft:light-dark(#5c636b,#a3abb3);--line:light-dark(#dfe3e7,#33383e);--link:light-dark(#0b57a4,#8dbcf2);--grey:light-dark(#b9c0c7,#596068);--warm:light-dark(#c2410c,#f59a66)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Source Sans 3","Source Sans Pro",system-ui,sans-serif}
+.page{max-width:860px;margin:auto;padding:28px 20px 64px}
+a{color:var(--link);text-decoration:none}a:hover{text-decoration:underline}
+a:focus-visible{outline:2px solid var(--link);outline-offset:3px}
+h1,h2,h3,p,ul,dl,dd,figure{margin:0}
+nav{display:flex;flex-wrap:wrap;gap:0 24px}
+nav a,.me a{display:inline-flex;align-items:center;min-height:44px}
+h1{font-size:34px;line-height:1.2;font-weight:700;margin:20px 0 14px}
+header p{margin-bottom:12px;max-width:72ch}
+.me{display:flex;flex-wrap:wrap;gap:0 20px}
+h2{font-size:24px;line-height:1.25;font-weight:700;margin-top:36px;padding-top:28px;border-top:1px solid var(--line);margin-bottom:14px}
+h3{font-size:18px;line-height:1.35;font-weight:700}
+.note,.meta{color:var(--soft)}.meta{font-size:16px}
+.news{display:grid;grid-template-columns:88px minmax(0,1fr);gap:6px 12px}
+.news dt{color:var(--soft)}
+.paper{display:grid;grid-template-columns:270px minmax(0,1fr);gap:28px;margin-top:28px;align-items:start}
+.paper p{margin-top:6px}
+.paper svg,.paper img{display:block;width:100%;height:auto}
+.paper svg text{font-size:13px;fill:var(--soft)}
+.links{display:flex;flex-wrap:wrap;gap:0 18px}.links a{padding:4px 0}
+.item{margin-top:20px}.item p{margin-top:3px}
+.head{display:flex;justify-content:space-between;flex-wrap:wrap;gap:0 20px}
+ul{padding-left:20px}li{margin-bottom:8px}
+footer{margin-top:40px;padding-top:20px;border-top:1px solid var(--line);color:var(--soft);font-size:15px}
+@media(max-width:680px){.paper{grid-template-columns:minmax(0,1fr);gap:14px;margin-top:36px}.paper figure{max-width:340px}.news{grid-template-columns:76px minmax(0,1fr)}}
+</style>
+</head>
+<body>
+<div class="page">
+<nav aria-label="Sections"><a href="#research">Research</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#education">Education</a></nav>
+
+<header>
+<h1>Bora Ilban Bayrakci</h1>
+<p>I am a final-year BSc Artificial Intelligence student at the <a href="https://www.essex.ac.uk">University of Essex</a>. I work on reliable machine learning: how to tell whether a model will still hold up on a new device, after a sensor breaks, or for a different group of people.</p>
+<p>In summer 2026 I was an R&amp;D software intern at Rittal in Germany, working on 3D point clouds for robotic wiring. For my capstone project I am building an NLP pipeline for survey feedback with the UK Data Service.</p>
+<div class="me"><a href="mailto:bb24661@essex.ac.uk">bb24661@essex.ac.uk</a><a href="Bora_Ilban_Bayrakci_CV.pdf">CV (PDF)</a><a href="https://github.com/borabek">GitHub</a><a href="https://orcid.org/0009-0006-1059-4019">ORCID</a><a href="https://www.linkedin.com/in/bora-ilban-bayrakci-0386963ba/">LinkedIn</a></div>
+</header>
+
+<main>
+<h2>News</h2>
+<dl class="news">
+<dt>Dec 2026</dt><dd>Preprints of <a href="#goldilocks">Goldilocks</a>, <a href="#factorylens">FactoryLens</a> and <a href="#calibration">Calibration Buys a Derivative</a> are on Zenodo.</dd>
+<dt>Dec 2026</dt><dd>Our team built <a href="https://borabek.github.io/Game-Jam-Sussex/">Know Thyself</a>, a 3D browser game, at the HackSussex Game Jam.</dd>
+<dt>Nov 2026</dt><dd>Took part in Hack for Impact at Imperial College London and the Oxford NeuroTech Hackathon, where Goldilocks began.</dd>
+<dt>Jun 2026</dt><dd>Started a summer internship in R&amp;D at Rittal in Haiger, Germany.</dd>
+</dl>
+
+<h2 id="research">Research</h2>
+<p class="note">These are preprints and have not been peer reviewed. The code and results are public.</p>
+
+<article class="paper" id="calibration">
+<figure><svg viewBox="0 0 270 180" role="img" aria-label="Log-scale chart. As audits blend more groups, the hidden loss falls much faster for calibrated models than for uncalibrated ones.">
+<path d="M34 8V150H266" fill="none" stroke="var(--grey)"/>
+<path id="c1" fill="none" stroke="var(--warm)" stroke-width="2.5" d="M34 18L266 67.4"/>
+<path id="c2" fill="none" stroke="var(--link)" stroke-width="2.5" d="M34 23.1L266 121.9"/>
+<text x="150" y="30">not calibrated</text><text x="62" y="98">calibrated</text>
+<text x="34" y="168" text-anchor="middle">2</text><text x="266" y="168" text-anchor="end">20 groups</text><text x="12" y="112" transform="rotate(-90 12 112)">hidden loss</text>
+</svg></figure>
+<div><h3>Calibration Buys a Derivative: How Many Groups Must an Audit Blend?</h3>
+<p><b>Bora Ilban Bayrakci</b></p><p class="meta">Zenodo preprint, 2026</p>
+<div class="links"><a href="https://doi.org/10.5281/zenodo.25672952">DOI</a><a href="https://github.com/borabek/calibration-buys-a-derivative/blob/main/main.pdf">Paper</a><a href="https://github.com/borabek/calibration-buys-a-derivative">Code</a><a href="https://borabek.github.io/calibration-buys-a-derivative/">Demo</a></div>
+<p>One risk model can beat another in every hospital, and in every mix of up to <i>k</i> hospitals, and still lose on all patients together. If both models are calibrated in every group, the hidden AUROC loss is at most 1/(3<i>k</i>²). The proofs are checked in Lean 4, and 99 of 123 predictions locked before ten studies on public data held.</p></div>
+</article>
+
+<article class="paper" id="goldilocks">
+<figure><svg viewBox="0 0 270 190" role="img" aria-label="Line chart of eight sleep-staging models on the training headband and three new datasets. The best model at home drops below the worst one on all three."><g id="lines"></g></svg></figure>
+<div><h3>The recorder is not what breaks it: a pre-registered test of forehead-EEG sleep staging on unseen datasets</h3>
+<p><b>Bora Ilban Bayrakci</b></p><p class="meta">Zenodo preprint, 2026</p>
+<div class="links"><a href="https://doi.org/10.5281/zenodo.25547978">DOI</a><a href="https://borabek.github.io/goldilocks-neurotech/">Project page</a><a href="https://github.com/borabek/goldilocks-neurotech">Code</a></div>
+<p>Sleep-staging models that score well on one EEG headband lose much of their accuracy on other datasets. I expected the recording hardware to be the cause. Scoring the same 20 people and nights from a clinical recorder changed kappa by only −0.010 and +0.012, so I rejected that explanation. A model’s score at home was also a poor guide to its score elsewhere.</p></div>
+</article>
+
+<article class="paper" id="factorylens">
+<figure><img src="img/factorylens.jpg" width="540" height="270" alt="A bagel seen by a colour camera, and the same bagel as a height map from a 3D sensor"></figure>
+<div><h3>When One Sensor Breaks: Reliability-Aware RGB + 3D Anomaly Detection, a Corruption Benchmark and Calibrated Alarms</h3>
+<p><b>Bora Ilban Bayrakci</b></p><p class="meta">Zenodo preprint, 2026</p>
+<div class="links"><a href="https://doi.org/10.5281/zenodo.25547664">DOI</a><a href="https://borabek.github.io/factorylens/">Project page</a><a href="https://github.com/borabek/factorylens">Code</a><a href="https://huggingface.co/spaces/bora2005/factorylens">Demo</a></div>
+<p>Factory inspection can combine a colour camera with a 3D sensor, but a faulty sensor can make the pair worse than one healthy sensor. I built a benchmark of sensor faults and a signal that spots the faulty sensor without labels. With a corrupted camera it cut false alarms on good parts from 94% to 19%. On a second dataset false alarms fell again, but the gain in ranking accuracy did not repeat.</p></div>
+</article>
+
+<h2 id="experience">Experience</h2>
+<div class="item"><div class="head"><h3>Rittal, R&amp;D Software Intern</h3><span class="meta">Jun – Aug 2026</span></div>
+<p class="meta">Haiger, Germany. THM EIEM Internship Programme, funded by the Turing Scheme.</p>
+<p>Trained a PointNet++ model that finds and classifies connection points in 3D point clouds of electrical terminal blocks, and built the Python workflow that turns a new STEP model into predicted 3D coordinates.</p></div>
+<div class="item"><div class="head"><h3>UK Data Service, Capstone Project</h3><span class="meta">2026 – 27</span></div>
+<p>Building an NLP pipeline for survey feedback that masks personal data, groups duplicates and models topics, with a comparative evaluation of the methods.</p></div>
+
+<h2 id="projects">Projects</h2>
+<ul>
+<li><b>Activity recognition on an ESP32.</b> A small neural network on a microcontroller that recognises six activities, with 93.35% accuracy on people it never saw. I wrote the int8 inference code myself. Course project, University of Helsinki. <a href="https://github.com/borabek/esp32-activity-recognition">Code</a></li>
+<li><b>Know Thyself.</b> A 3D stealth game in the browser whose opponents learn your habits and predict your route. Team project, HackSussex Game Jam. <a href="https://borabek.github.io/Game-Jam-Sussex/">Play</a>, <a href="https://github.com/borabek/Game-Jam-Sussex">code</a></li>
+<li><b>Safety Car.</b> A freight-planning agent built in one day. The language model only reads messages, fixed rules decide, and a person approves larger payments. Team project, Hack for Impact, Imperial College London. <a href="https://safety-car-race.streamlit.app">Demo</a>, <a href="https://github.com/borabek/Hack-for-Impact">code</a></li>
+<li><b>Counter.</b> Helps private renters in England check a rent increase or eviction notice against the 2026 rules. Consumer AI Hackathon. <a href="https://consumer-ai-hackathon.vercel.app">Demo</a>, <a href="https://github.com/borabek/Consumer-Ai-Hackathon">code</a></li>
+</ul>
+
+<h2 id="education">Education</h2>
+<div class="item" style="margin-top:0"><div class="head"><h3>BSc Artificial Intelligence, University of Essex</h3><span class="meta">Expected 2027</span></div>
+<p>Final-year modules: Machine Learning, Natural Language Engineering, Computer Vision, Advanced Programming and Generative Programming. I took Year 1 at the University of Essex International College.</p></div>
+
+<h2>Awards</h2>
+<ul>
+<li>Second place, iTeams Grand Final, Essex Startups, 2026. I was the sole developer in a team of six working with the founders of Mean Peach.</li>
+<li>Most Improved Award, CityMUN III, City St George’s, University of London, 2026.</li>
+</ul>
+</main>
+
+<footer>Last updated December 2026. Bagel images from <a href="https://www.mvtec.com/company/research/datasets/mvtec-3d-ad">MVTec 3D-AD</a>, <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a>.</footer>
+</div>
+<script>
+{
+// Cohen's kappa: headband, Sleep-EDF, DOD-H, HMC. Source: goldilocks-neurotech/paper/numbers.tex
+const M=[[.734,.103,.325,.378],[.728,.086,.297,.372],[.727,.075,.331,.375],[.712,.089,.221,.345],[.662,.114,.393,.398],[.661,.579,.111,.331],[.737,.099,.300,.380],[.479,.181,.445,.430]];
+const x=i=>44+i*68,y=v=>158-v*185;
+document.getElementById('lines').innerHTML=
+  [0,.2,.4,.6,.8].map(v=>`<path d="M34 ${y(v)}H266" stroke="var(--line)"/><text x="28" y="${y(v)+4}" text-anchor="end">${v}</text>`).join('')+
+  M.map((m,i)=>`<polyline fill="none" stroke="var(--${i==6?'link':i==7?'warm':'grey'})" stroke-width="${i>5?2.5:1.2}" points="${m.map((v,j)=>x(j)+','+y(v)).join(' ')}"/>`).join('')+
+  `<text x="54" y="${y(.737)-2}" style="fill:var(--link)">best at home</text><text x="266" y="${y(.52)}" text-anchor="end" style="fill:var(--warm)">worst at home</text>`+
+  ['Home','Sleep-EDF','DOD-H','HMC'].map((t,i)=>`<text x="${x(i)}" y="178" text-anchor="middle">${t}</text>`).join('');
+// Hidden loss for k = 2 to 20, log-log: 1/(4k) and 1/(3k^2)
+const X=k=>34+232*Math.log10(k/2),Y=v=>18-Math.log10(v/.125)*49.4,L=f=>`M${X(2)} ${Y(f(2))}L${X(20)} ${Y(f(20))}`;
+document.getElementById('c1').setAttribute('d',L(k=>1/(4*k)));document.getElementById('c2').setAttribute('d',L(k=>1/(3*k*k)));
+}
+</script>
+</body>
+</html>
